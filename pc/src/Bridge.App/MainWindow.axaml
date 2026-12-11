@@ -1,0 +1,49 @@
+<Window x:Class="Bridge.App.MainWindow"
+        xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ESP32-C3 PC 桥接" Width="780" Height="700">
+  <Grid Margin="16" RowDefinitions="Auto,Auto,*,Auto">
+
+    <!-- 1. serial connection -->
+    <Border Grid.Row="0" BorderBrush="#DDD" BorderThickness="1" CornerRadius="6" Padding="12" Margin="0,0,0,10">
+      <StackPanel Spacing="8">
+        <TextBlock Text="1. 串口连接" FontWeight="Bold"/>
+        <StackPanel Orientation="Horizontal" Spacing="8">
+          <TextBlock Text="串口" VerticalAlignment="Center"/>
+          <ComboBox x:Name="PortBox" Width="140"/>
+          <Button x:Name="RefreshPortsButton" Content="刷新"/>
+          <Button x:Name="ConnectButton" Content="连接"/>
+          <TextBlock x:Name="StatusText" Text="未连接" VerticalAlignment="Center" Foreground="#888"/>
+        </StackPanel>
+      </StackPanel>
+    </Border>
+
+    <!-- 2. WiFi setup -->
+    <Border Grid.Row="1" BorderBrush="#DDD" BorderThickness="1" CornerRadius="6" Padding="12" Margin="0,0,0,10">
+      <StackPanel Spacing="8">
+        <TextBlock Text="2. WiFi 配网" FontWeight="Bold"/>
+        <Button x:Name="ScanButton" Content="扫描附近 WiFi" HorizontalAlignment="Left"/>
+        <TextBlock Text="扫描结果（点击选中）" Foreground="#888"/>
+        <ListBox x:Name="ApView" Height="170" BorderBrush="#DDD" BorderThickness="1"/>
+        <StackPanel Orientation="Horizontal" Spacing="8">
+          <TextBlock Text="SSID" VerticalAlignment="Center"/>
+          <TextBox x:Name="SsidBox" Width="200"/>
+          <TextBlock Text="密码" VerticalAlignment="Center"/>
+          <TextBox x:Name="PwdInput" Width="180" PasswordChar="●"/>
+          <Button x:Name="ConnectWifiButton" Content="连接"/>
+          <Button x:Name="ForgetButton" Content="忘记已存网络"/>
+        </StackPanel>
+      </StackPanel>
+    </Border>
+
+    <!-- 3. board log -->
+    <Border Grid.Row="2" BorderBrush="#DDD" BorderThickness="1" CornerRadius="6" Padding="12">
+      <StackPanel Spacing="8">
+        <TextBlock Text="3. 板子日志" FontWeight="Bold"/>
+        <TextBox x:Name="LogBox" IsReadOnly="True" FontFamily="Consolas,monospace" FontSize="12"/>
+      </StackPanel>
+    </Border>
+
+    <Button Grid.Row="3" x:Name="ClearLogButton" Content="清空日志" HorizontalAlignment="Right" Margin="0,10,0,0"/>
+  </Grid>
+</Window>
