@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{E222048E-A21B-4C91-94CA-DB95D2993C19}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bridge.Core", "src\Bridge.Core\Bridge.Core.csproj", "{609F93E6-7952-42FA-8A79-A1BC2582C271}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bridge.App", "src\Bridge.App\Bridge.App.csproj", "{606E4D7F-84D7-449F-ABCC-EC6172E3D670}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{609F93E6-7952-42FA-8A79-A1BC2582C271}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{609F93E6-7952-42FA-8A79-A1BC2582C271}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{609F93E6-7952-42FA-8A79-A1BC2582C271}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{609F93E6-7952-42FA-8A79-A1BC2582C271}.Release|Any CPU.Build.0 = Release|Any CPU
+		{606E4D7F-84D7-449F-ABCC-EC6172E3D670}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{606E4D7F-84D7-449F-ABCC-EC6172E3D670}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{606E4D7F-84D7-449F-ABCC-EC6172E3D670}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{606E4D7F-84D7-449F-ABCC-EC6172E3D670}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{609F93E6-7952-42FA-8A79-A1BC2582C271} = {E222048E-A21B-4C91-94CA-DB95D2993C19}
+		{606E4D7F-84D7-449F-ABCC-EC6172E3D670} = {E222048E-A21B-4C91-94CA-DB95D2993C19}
+	EndGlobalSection
+EndGlobal
