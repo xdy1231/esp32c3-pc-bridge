@@ -1,0 +1,13 @@
+# Target
+CONFIG_IDF_TARGET="esp32c3"
+
+# Console over USB (USB-Serial-JTAG on ESP32-C3)
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
+
+# WiFi -> PC tunnel phase (router/NAT on the board)
+CONFIG_LWIP_IP_FORWARD=y
+CONFIG_LWIP_IPV4_NAPT=y
+CONFIG_LWIP_MAX_SOCKETS=16
+
+# Later: BLE HID host phase will add BT config here

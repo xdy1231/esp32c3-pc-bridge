@@ -1,0 +1,17 @@
+# ESP-IDF build artifacts
+firmware/build/
+firmware/managed_components/
+firmware/dependencies.lock
+firmware/sdkconfig
+firmware/sdkconfig.old
+
+# PC side (.NET / Avalonia)
+pc/**/bin/
+pc/**/obj/
+
+# misc
+*.log
+__pycache__/
+.venv/
+.idea/
+.vscode/
